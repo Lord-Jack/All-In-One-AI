@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="My Favorites - All in One AI">
+    <meta name="description" content="View your saved and favorite AI tools.">
+    <title>My Favorites - All in One AI</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/enhancements.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </div>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">🤖</span>
+                All in One <span>AI</span>
+            </a>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../categories/index.html">All Tools</a></li>
+                <li><a href="../ai-art.html">AI Art</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li><button class="theme-toggle-btn" aria-label="Toggle Theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>❤️ My Favorites</h1>
+            <p>Here are all the AI tools you've saved for quick access. Your favorites are synced across devices when you're signed in.</p>
+        </div>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="search-section">
+        <div class="search-container">
+            <div class="filters-bar" style="justify-content: center;">
+                <select id="filterCategory">
+                    <option value="all">📂 All Categories</option>
+                </select>
+                <select id="filterPricing">
+                    <option value="all">💰 All Pricing</option>
+                    <option value="free">✅ Free</option>
+                    <option value="freemium">⭐ Freemium</option>
+                    <option value="paid">💵 Paid</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <section class="tools-list-section">
+        <div class="container">
+            <div class="tools-list-header">
+                <h2 id="categoryTitle">Saved Tools</h2>
+                <span id="totalToolsCount" class="total-count">Loading...</span>
+            </div>
+            <div id="toolsContainer" class="featured-grid"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>🤖 All in One <span>AI</span></h4>
+                <p>Your ultimate AI tools directory.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../categories/index.html">All Tools</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="../terms.html">Terms & Disclaimer</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="footerYear">2025</span> All in One AI by Lord_Jack.
+        </div>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/enhancements.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (!urlParams.has('fav')) {
+                urlParams.set('fav', 'true');
+                window.history.replaceState({}, '', `${window.location.pathname}?${urlParams}`);
+            }
+            if (typeof renderToolsByCategory === 'function') {
+                renderToolsByCategory();
+            }
+            if (typeof initFilters === 'function') {
+                initFilters();
+            }
+        });
+    </script>
+</body>
+</html>

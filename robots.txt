@@ -1,0 +1,8 @@
+# robots.txt for All in One AI by Lord_Jack
+# https://allinoneai.lordjack.com
+
+User-agent: *
+Allow: /
+
+Sitemap: https://allinoneai.lordjack.com/sitemap.xml
+

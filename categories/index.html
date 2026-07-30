@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="All AI Tools Directory - Browse 260+ AI tools by Category | All in One AI">
+    <meta name="description" content="Browse our complete directory of 260+ AI tools across 47 categories. Filter by pricing, platform, and category to find the perfect AI tool.">
+    <meta name="keywords" content="AI tools directory, AI categories, AI tool list, ChatGPT alternatives, AI software, AI platforms">
+    <meta name="author" content="Lord_Jack_Community">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="All AI Tools Directory - All in One AI by Lord_Jack">
+    <meta property="og:description" content="Browse 260+ AI tools across 47 categories. Find writing, image, video, code, and more AI tools.">
+    <title>All AI Tools - All in One AI by Lord_Jack</title>
+<link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/enhancements.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>ðŸ¤–</text></svg>">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "All AI Tools Directory",
+        "description": "Browse 260+ curated AI tools across 47 categories. Filter by pricing, platform, and category.",
+        "url": "https://allinoneai.lordjack.com/categories/",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "All in One AI by Lord_Jack",
+            "url": "https://allinoneai.lordjack.com"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">ðŸ¤–</span>
+                All in One <span>AI</span>
+            </a>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="index.html" class="active">All Tools</a></li>
+                <li><a href="../ai-art.html">AI Art</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li><button class="theme-toggle-btn" aria-label="Toggle Theme">ðŸŒ™</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <h1>📂 All AI Tools</h1>
+            <p>Browse 260+ curated AI tools across 47 categories. Filter by pricing, platform, rating, or view your saved favorites.</p>
+        </div>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="search-section">
+        <div class="search-container">
+            <div class="filters-bar">
+                <select id="filterCategory">
+                    <option value="all">ðŸ“‚ All Categories</option>
+                </select>
+                <select id="filterPricing">
+                    <option value="all">ðŸ’° All Pricing</option>
+                    <option value="free">âœ… Free</option>
+                    <option value="freemium">â­ Freemium</option>
+                    <option value="paid">ðŸ’µ Paid</option>
+                </select>
+                <select id="filterPlatform">
+                    <option value="all">ðŸŒ All Platforms</option>
+                    <option value="web">ðŸŒ Web</option>
+                    <option value="mobile">ðŸ“± Mobile</option>
+                    <option value="desktop">ðŸ’» Desktop</option>
+                </select>
+                <select id="filterSort">
+                    <option value="popular">ðŸ”¥ Most Popular</option>
+                    <option value="rating-desc">â˜… Highest Rated</option>
+                    <option value="name-asc">ðŸ”¤ Name (A-Z)</option>
+                    <option value="name-desc">ðŸ”¤ Name (Z-A)</option>
+                </select>
+                <button id="favFilterBtn" class="btn-fav-filter" type="button">
+                    â¤ï¸ Favorites
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories-section" style="padding:40px 24px;">
+        <div class="container">
+            <div id="allCategories" class="categories-grid"></div>
+        </div>
+    </section>
+
+    <!-- TOOLS LIST -->
+    <section class="tools-list-section">
+        <div class="container">
+            <div class="tools-list-header">
+                <h2 id="categoryTitle">All AI Tools</h2>
+                <span id="totalToolsCount" class="total-count">Loading...</span>
+            </div>
+            <div id="toolsContainer" class="featured-grid"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>ðŸ¤– All in One <span>AI</span></h4>
+                <p>Your ultimate AI tools directory. Find the perfect AI tool for every task, every need, all in one place. Curated with â¤ï¸ by the Lord_Jack Community.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="index.html">All Tools</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Popular Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="?cat=Text+%26+Writing">âœï¸ Text & Writing</a></li>
+                    <li><a href="?cat=Image+Generation">ðŸŽ¨ Image Generation</a></li>
+                    <li><a href="?cat=Video+Creation">ðŸŽ¬ Video Creation</a></li>
+                    <li><a href="?cat=Code+%26+Development">ðŸ’» Code & Development</a></li>
+                    <li><a href="?cat=Audio+%26+Music">ðŸŽµ Audio & Music</a></li>
+                </ul>
+            </div>
+<div>
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="../privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="../terms.html">Terms & Disclaimer</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Community</h4>
+                <ul class="footer-links">
+                    <li><a href="../about.html">About Lord_Jack</a></li>
+                    <li><a href="../contact.html">Suggest a Tool</a></li>
+                    <li><a href="../contact.html">Report Issue</a></li>
+                    <li><a href="../contact.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="footerYear">2025</span> All in One AI by Lord_Jack. All rights reserved. Built with â¤ï¸ by Lord_Jack_Community.
+        </div>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/enhancements.js"></script>
+</body>
+</html>
+

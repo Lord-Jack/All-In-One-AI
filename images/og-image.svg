@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e17"/>
+      <stop offset="100%" style="stop-color:#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00f0ff"/>
+      <stop offset="100%" style="stop-color:#ff00ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="200" cy="150" r="120" fill="#00f0ff" opacity="0.08"/>
+  <circle cx="1000" cy="500" r="150" fill="#ff00ff" opacity="0.08"/>
+  <text x="600" y="260" font-size="120" text-anchor="middle">&#129302;</text>
+  <text x="600" y="370" font-family="Arial" font-size="52" font-weight="bold" text-anchor="middle" fill="url(#accent)">All in One AI</text>
+  <text x="600" y="430" font-family="Arial" font-size="28" text-anchor="middle" fill="#9ca3af">The Ultimate AI Tools Directory</text>
+  <text x="600" y="490" font-family="Arial" font-size="22" text-anchor="middle" fill="#00f0ff">200+ AI Tools - 22+ Categories - 100% Free</text>
+  <text x="600" y="560" font-family="Arial" font-size="18" text-anchor="middle" fill="#6b7280">by Lord_Jack Community</text>
+</svg>

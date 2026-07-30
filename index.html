@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="All in One AI by Lord_Jack - The Ultimate AI Tools Directory">
+    <meta name="description" content="Find the best AI tools for any need. Browse 260+ AI tools across 47 categories including text, image, video, audio, code, and more. Your one-stop AI discovery hub.">
+    <meta name="keywords" content="AI tools, artificial intelligence, AI directory, ChatGPT, Midjourney, AI writing, AI image generation, AI video, AI coding tools, best AI tools, free AI tools">
+    <meta name="author" content="Lord_Jack_Community">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://allinoneai.lordjack.com">
+    <meta property="og:title" content="All in One AI by Lord_Jack - Find Every AI Tool You Need">
+    <meta property="og:description" content="The ultimate AI tools directory. Find the perfect AI tool for any task across 47+ categories with 260+ curated tools.">
+    <meta property="og:image" content="images/og-image.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>All in One AI by Lord_Jack - Ultimate AI Tools Directory</title>
+    <meta name="theme-color" content="#0d9488">
+<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/enhancements.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "All in One AI by Lord_Jack",
+        "url": "https://allinoneai.lordjack.com",
+        "description": "The ultimate AI tools directory. Find the perfect AI tool for writing, design, coding, video, audio, and more. All in one place.",
+        "author": {
+            "@type": "Organization",
+            "name": "Lord_Jack_Community"
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://allinoneai.lordjack.com/categories/?search={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </div>
+
+    <!-- Video Background -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-digital-animation-of-blue-circuit-board-98-large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+        <!-- Floating Particles -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🤖</span>
+                All in One <span>AI</span>
+            </a>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="categories/index.html">All Tools</a></li>
+                <li><a href="ai-art.html">AI Art</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" id="loginLink">Sign In</a></li>
+                <li><a href="register.html" id="registerLink" style="display:none;">Register</a></li>
+                <li><a href="#" id="logoutLink" style="display:none;">Sign Out</a></li>
+                <li><button class="theme-toggle-btn" aria-label="Toggle Theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content container">
+            <div class="hero-badge">
+                🤖 260+ AI Tools Curated for You
+            </div>
+            <h1>Find the Perfect AI Tool<br>For Every Task</h1>
+            <p>Your ultimate AI discovery hub. Search, browse, and find the best AI tools for writing, design, coding, video, audio, and everything in between. All in one place.</p>
+            <div class="btn-group">
+                <a href="#search" class="btn btn-primary">🔍 Search AI Tools</a>
+                <a href="categories/index.html" class="btn btn-outline-light">📂 Browse Categories</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="260">0</span>
+                    <span class="stat-label">AI Tools</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="47">0</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-label">% Free to Access</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRENDING TICKER -->
+    <div class="trending-ticker" id="trendingTicker"></div>
+
+    <!-- SEARCH SECTION -->
+    <section class="search-section" id="search">
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search for AI tools... e.g., ChatGPT, video generator, code assistant" autocomplete="off">
+                <button id="searchBtn" class="btn btn-primary">🔍 Search</button>
+            </div>
+            <div class="filters-bar">
+                <select id="filterCategory">
+                    <option value="all">📂 All Categories</option>
+                </select>
+                <select id="filterPricing">
+                    <option value="all">💰 All Pricing</option>
+                    <option value="free">✅ Free</option>
+                    <option value="freemium">⭐ Freemium</option>
+                    <option value="paid">💵 Paid</option>
+                </select>
+                <select id="filterPlatform">
+                    <option value="all">🌐 All Platforms</option>
+                    <option value="web">🌐 Web</option>
+                    <option value="mobile">📱 Mobile</option>
+                    <option value="desktop">💻 Desktop</option>
+                </select>
+            </div>
+            <div id="searchResults" class="search-results"></div>
+        </div>
+    </section>
+
+    <!-- TOOL OF THE DAY -->
+    <section class="categories-section" style="padding-bottom:0;">
+        <div class="container">
+            <div id="toolOfDay"></div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Browse by Category</h2>
+            <p class="section-subtitle">Find exactly what you need — from writing assistants to AI video generators, we've got every category covered.</p>
+            <div id="categoriesGrid" class="categories-grid"></div>
+            <div style="text-align:center; margin-top:32px;">
+                <a href="categories/index.html" class="btn btn-outline">View All Categories →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED / POPULAR TOOLS -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">🔥 Popular AI Tools</h2>
+            <p class="section-subtitle">The most popular and highly-rated AI tools chosen by our community.</p>
+            <div id="featuredTools" class="featured-grid"></div>
+            <div style="text-align:center; margin-top:32px;">
+                <a href="categories/index.html" class="btn btn-primary">🚀 Explore All Tools</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI ART SHOWCASE -->
+    <section class="ai-showcase-section">
+        <div class="container">
+            <h2 class="section-title">🎨 AI-Generated Art</h2>
+            <p class="section-subtitle">Every piece is unique — created in real-time by our procedural art engine. No two visits will look the same.</p>
+            <div id="aiShowcaseGrid" class="ai-showcase-grid"></div>
+            <div style="text-align:center; margin-top:32px;">
+                <a href="ai-art.html" class="btn btn-primary">✨ Explore Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO SHOWCASE -->
+    <section class="video-showcase-section">
+        <div class="container">
+            <h2 class="section-title">🎬 AI Video Showcase</h2>
+            <p class="section-subtitle">Watch AI-generated video demonstrations and see what modern AI can create — from text prompts to cinematic visuals.</p>
+            <div class="video-showcase-container">
+                <div class="video-showcase-placeholder">
+                    <div class="play-icon">▶</div>
+                    <h3>AI Video Creation in Action</h3>
+                    <p>From text prompts to stunning visuals — AI is transforming video creation</p>
+                    <div style="display:flex;gap:12px;z-index:1;flex-wrap:wrap;justify-content:center;">
+                        <a href="categories/index.html?cat=Video+Creation" class="btn btn-primary btn-sm">🎬 Explore Video Tools</a>
+                        <a href="categories/index.html?cat=Image+Generation" class="btn btn-outline-light btn-sm">🎨 Image Tools</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Why All in One AI?</h2>
+            <p class="section-subtitle">The most comprehensive, curated, and user-friendly AI tools directory on the web.</p>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;margin-top:32px;">
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🎯</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">Curated Quality</h3>
+                    <p style="color:var(--gray-500);">Every tool is hand-picked and reviewed for quality, usefulness, and reliability.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">📂</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">47+ Categories</h3>
+                    <p style="color:var(--gray-500);">From writing to gaming, design to development — we cover every AI domain.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🔗</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">Direct Access</h3>
+                    <p style="color:var(--gray-500);">No sign-ups, no gatekeeping. Click and go directly to the tool you need.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🆓</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">Free Forever</h3>
+                    <p style="color:var(--gray-500);">This directory is and always will be 100% free. No ads, no premium tiers.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🔄</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">Always Updated</h3>
+                    <p style="color:var(--gray-500);">We constantly add new AI tools and update existing ones with the latest info.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🌍</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">Community Driven</h3>
+                    <p style="color:var(--gray-500);">Built by the Lord_Jack community for everyone. Suggestions always welcome.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+        <div class="newsletter-card">
+            <h2>📬 Stay in the Loop</h2>
+            <p>Get notified when we add new AI tools, features, and exclusive content. No spam, ever.</p>
+            <form id="newsletterForm" class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">🎉 Subscribe</button>
+            </form>
+            <div class="newsletter-badges">
+                <span class="newsletter-badge">✅ No spam</span>
+                <span class="newsletter-badge">🔄 Weekly updates</span>
+                <span class="newsletter-badge">🆓 Free forever</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>🤖 All in One <span>AI</span></h4>
+                <p>Your ultimate AI tools directory. Find the perfect AI tool for every task, every need, all in one place. Curated with ❤️ by the Lord_Jack Community.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories/index.html">All Tools</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Popular Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="categories/index.html?cat=Text+%26+Writing">✍️ Text & Writing</a></li>
+                    <li><a href="categories/index.html?cat=Image+Generation">🎨 Image Generation</a></li>
+                    <li><a href="categories/index.html?cat=Video+Creation">🎬 Video Creation</a></li>
+                    <li><a href="categories/index.html?cat=Code+%26+Development">💻 Code & Development</a></li>
+                    <li><a href="categories/index.html?cat=Audio+%26+Music">🎵 Audio & Music</a></li>
+                </ul>
+            </div>
+<div>
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Disclaimer</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Community</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Lord_Jack</a></li>
+                    <li><a href="contact.html">Suggest a Tool</a></li>
+                    <li><a href="contact.html">Report Issue</a></li>
+                    <li><a href="contact.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="footerYear">2025</span> All in One AI by Lord_Jack. All rights reserved. Built with ❤️ by Lord_Jack_Community.
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/art-generator.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/enhancements.js"></script>
+    <script>
+        // Initialize homepage AI art showcase
+        document.addEventListener('DOMContentLoaded', function() {
+            const showcaseGrid = document.getElementById('aiShowcaseGrid');
+            if (showcaseGrid && typeof generateArt !== 'undefined') {
+                generateArtGallery(showcaseGrid, 3);
+            }
+
+            // Check authentication status and update navigation
+            fetch('/api/auth/status')
+                .then(res => res.json())
+                .then(data => {
+                    const loginLink = document.getElementById('loginLink');
+                    const registerLink = document.getElementById('registerLink');
+                    const logoutLink = document.getElementById('logoutLink');
+
+                    if (data.authenticated) {
+                        loginLink.style.display = 'none';
+                        registerLink.style.display = 'none';
+                        logoutLink.style.display = 'block';
+                    } else {
+                        loginLink.style.display = 'block';
+                        registerLink.style.display = 'none';
+                        logoutLink.style.display = 'none';
+                    }
+                })
+                .catch(err => console.error('Auth check failed:', err));
+
+            // Handle logout
+            document.getElementById('logoutLink').addEventListener('click', async (e) => {
+                e.preventDefault();
+                try {
+                    const response = await fetch('/api/logout', {
+                        method: 'POST'
+                    });
+                    if (response.ok) {
+                        window.location.href = 'index.html';
+                    }
+                } catch (error) {
+                    console.error('Logout failed:', error);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+

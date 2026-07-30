@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="AI Art Gallery - AI Generated Art | All in One AI by Lord_Jack">
+    <meta name="description" content="Browse AI-generated art created in real-time. Explore procedural generative art, fractal patterns, neural networks, and more.">
+    <meta name="author" content="Lord_Jack_Community">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI Art Gallery - All in One AI by Lord_Jack">
+    <meta property="og:description" content="Explore AI-generated art created in real-time with procedural generation techniques.">
+    <title>AI Art Gallery - All in One AI by Lord_Jack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/enhancements.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="orb"></div>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🤖</span>
+                All in One <span>AI</span>
+            </a>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories/index.html">All Tools</a></li>
+                <li><a href="ai-art.html" class="active">AI Art</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle-btn" aria-label="Toggle Theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <h1>🎨 AI Art Gallery</h1>
+            <p>Explore AI-generated art created in real-time using procedural generation algorithms</p>
+        </div>
+    </section>
+
+    <!-- ART CONTROLS -->
+    <section class="search-section">
+        <div class="search-container" style="text-align:center;">
+            <div class="art-controls">
+                <div class="art-control-group">
+                    <label for="artStyle">Style</label>
+                    <select id="artStyle">
+                        <option value="random">🎲 Random</option>
+                        <option value="flow">🌊 Flow Field</option>
+                        <option value="neural">🧠 Neural Tree</option>
+                        <option value="geometric">🔷 Geometric</option>
+                        <option value="wave">〰️ Wave Field</option>
+                        <option value="cellular">🧬 Cellular</option>
+                    </select>
+                </div>
+                <div class="art-control-group">
+                    <label for="artPalette">Palette</label>
+                    <select id="artPalette">
+                        <option value="-1">🎨 Random</option>
+                    </select>
+                </div>
+                <div class="art-control-group">
+                    <label for="artCount">Pieces</label>
+                    <select id="artCount">
+                        <option value="4">4</option>
+                        <option value="6" selected>6</option>
+                        <option value="9">9</option>
+                        <option value="12">12</option>
+                    </select>
+                </div>
+                <button id="generateArtBtn" class="btn btn-primary" style="align-self:flex-end;">
+                    ✨ Generate New Art
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ART GALLERY -->
+    <section class="ai-art-gallery-section">
+        <div class="container">
+            <div id="aiArtGalleryContainer" class="ai-art-gallery"></div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">All art is generated in real-time using JavaScript Canvas API — no AI API keys needed, no server calls, no hidden costs.</p>
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;margin-top:32px;">
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🖌️</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">Procedural Generation</h3>
+                    <p style="color:var(--gray-500);">Each piece is unique, created by mathematical algorithms that simulate AI art styles.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🎨</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">10 Color Palettes</h3>
+                    <p style="color:var(--gray-500);">From Neon Nights to Aurora, each palette brings a distinct mood to the art.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">⚡</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">5 Generation Styles</h3>
+                    <p style="color:var(--gray-500);">Flow fields, neural trees, geometric patterns, wave fields, and cellular automata.</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <div style="font-size:2.5rem;margin-bottom:12px;">🔒</div>
+                    <h3 style="color:var(--gray-800);margin-bottom:8px;">100% Client-Side</h3>
+                    <p style="color:var(--gray-500);">All generation happens in your browser. Nothing is sent to any server.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>🤖 All in One <span>AI</span></h4>
+                <p>Your ultimate AI tools directory. Find the perfect AI tool for every task, every need, all in one place. Curated with ❤️ by the Lord_Jack Community.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories/index.html">All Tools</a></li>
+                    <li><a href="ai-art.html">AI Art Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Popular Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="categories/index.html?cat=Text+%26+Writing">✍️ Text & Writing</a></li>
+                    <li><a href="categories/index.html?cat=Image+Generation">🎨 Image Generation</a></li>
+                    <li><a href="categories/index.html?cat=Video+Creation">🎬 Video Creation</a></li>
+                    <li><a href="categories/index.html?cat=Code+%26+Development">💻 Code & Development</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Disclaimer</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Community</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Lord_Jack</a></li>
+                    <li><a href="contact.html">Suggest a Tool</a></li>
+                    <li><a href="contact.html">Report Issue</a></li>
+                    <li><a href="contact.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="footerYear">2025</span> All in One AI by Lord_Jack. All rights reserved. Built with ❤️ by Lord_Jack_Community.
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/art-generator.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/enhancements.js"></script>
+    <script>
+        // Initialize AI Art Gallery
+        document.addEventListener('DOMContentLoaded', function() {
+            // Populate palette dropdown
+            const paletteSelect = document.getElementById('artPalette');
+            if (paletteSelect && typeof ART_PALETTES !== 'undefined') {
+                ART_PALETTES.forEach((palette, index) => {
+                    const option = document.createElement('option');
+                    option.value = index;
+                    option.textContent = '🎨 ' + palette.name;
+                    paletteSelect.appendChild(option);
+                });
+            }
+
+            // Generate initial gallery
+            const galleryContainer = document.getElementById('aiArtGalleryContainer');
+            if (galleryContainer && typeof generateArtGallery !== 'undefined') {
+                generateArtGallery(galleryContainer, 6);
+            }
+
+            // Generate button handler
+            const generateBtn = document.getElementById('generateArtBtn');
+            if (generateBtn) {
+                generateBtn.addEventListener('click', function() {
+                    const styleSelect = document.getElementById('artStyle');
+                    const paletteSelect = document.getElementById('artPalette');
+                    const countSelect = document.getElementById('artCount');
+                    
+                    const selectedStyle = styleSelect ? styleSelect.value : 'random';
+                    const selectedPalette = paletteSelect ? parseInt(paletteSelect.value) : -1;
+                    const count = countSelect ? parseInt(countSelect.value) : 6;
+
+                    if (galleryContainer && typeof generateArtGallery !== 'undefined') {
+                        // Clear and regenerate
+                        galleryContainer.innerHTML = '';
+
+                        if (selectedStyle !== 'random') {
+                            // Generate with specific style
+                            for (let i = 0; i < count; i++) {
+                                const artItem = document.createElement('div');
+                                artItem.className = 'ai-art-item';
+                                
+                                const canvas = document.createElement('canvas');
+                                canvas.width = 400;
+                                canvas.height = 300;
+                                canvas.className = 'ai-art-canvas';
+
+                                const info = document.createElement('div');
+                                info.className = 'ai-art-info';
+
+                                const paletteIndex = selectedPalette >= 0 ? selectedPalette : Math.floor(Math.random() * ART_PALETTES.length);
+                                const seed = Date.now() + i * 1000 + Math.random() * 10000;
+                                const meta = generateArt(canvas, selectedStyle, paletteIndex, seed);
+
+                                info.innerHTML = `
+                                    <span class="ai-art-style">${meta.style.charAt(0).toUpperCase() + meta.style.slice(1)}</span>
+                                    <span class="ai-art-palette">${meta.palette}</span>
+                                `;
+
+                                artItem.appendChild(canvas);
+                                artItem.appendChild(info);
+                                galleryContainer.appendChild(artItem);
+                            }
+                        } else {
+                            generateArtGallery(galleryContainer, count);
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
